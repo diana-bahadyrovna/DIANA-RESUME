@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+background: #eeeeee;
+font-family: Arial, sans-serif;
+padding: 30px;
+color: #292929;
+}
+
+.resume {
+max-width: 1050px;
+margin: auto;
+background: white;
+display: grid;
+grid-template-columns: 37% 63%;
+min-height: 1400px;
+box-shadow: 0 5px 25px #cccccc;
+}
+
+.sidebar {
+background: #e9e8e6;
+padding: 320px 40px 40px;
+position: relative;
+}
+
+.photo {
+width: 245px;
+height: 245px;
+border: 10px solid white;
+border-radius: 50%;
+overflow: hidden;
+position: absolute;
+top: 45px;
+left: 50%;
+transform: translateX(-50%);
+}
+
+.photo img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+.sidebar section {
+margin-bottom: 35px;
+}
+
+.sidebar h2 {
+font-size: 21px;
+letter-spacing: 3px;
+text-transform: uppercase;
+margin-bottom: 15px;
+}
+
+.sidebar p {
+font-size: 15px;
+line-height: 1.7;
+margin-bottom: 10px;
+color: #555;
+}
+
+.skill {
+margin: 20px 0;
+font-size: 14px;
+}
+
+.skill span {
+display: block;
+width: 100%;
+height: 7px;
+background: #c8c8c8;
+margin-top: 8px;
+border-radius: 10px;
+}
+
+.content {
+position: relative;
+padding-bottom: 80px;
+}
+
+.name {
+background: #252529;
+margin-top: 100px;
+padding: 45px 30px;
+min-height: 200px;
+display: flex;
+align-items: center;
+}
+
+.name h1 {
+color: white;
+font-family: Georgia, serif;
+font-size: 36px;
+line-height: 1.5;
+letter-spacing: 2px;
+}
+
+.contacts {
+padding: 55px 45px;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 25px;
+}
+
+.contacts p {
+color: #555;
+font-size: 14px;
+line-height: 1.6;
+}
+
+.experience {
+padding: 20px 45px;
+}
+
+.experience h2 {
+font-size: 25px;
+letter-spacing: 4px;
+margin-bottom: 45px;
+}
+
+.experience article {
+margin-bottom: 70px;
+padding-left: 25px;
+border-left: 3px solid #cccccc;
+}
+
+.experience h3 {
+font-size: 17px;
+margin-bottom: 20px;
+}
+
+.experience article p {
+font-size: 16px;
+line-height: 1.9;
+color: #555;
+text-align: justify;
+}
+
+footer {
+position: absolute;
+bottom: 25px;
+left: 45px;
+font-weight: bold;
+font-size: 18px;
+}
+
+@media (max-width: 750px) {
+
+body {
+    padding: 0;
+}
+
+.resume {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar {
+    padding: 290px 30px 35px;
+}
+
+.photo {
+    width: 220px;
+    height: 220px;
+    top: 25px;
+}
+
+.name {
+    margin-top: 0;
+    padding: 35px 25px;
+}
+
+.name h1 {
+    font-size: 27px;
+}
+
+.contacts {
+    grid-template-columns: 1fr;
+    padding: 30px;
+}
+
+.experience {
+    padding: 25px 30px 70px;
+}
+
+.experience article p {
+    font-size: 14px;
+}
+
+footer {
+    bottom: 20px;
+    left: 30px;
+}
+}
